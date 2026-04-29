@@ -22,3 +22,4 @@ function FilterBar({ region, onRegionChange, sortBy, onSortChange }) {
 }
 
 export default FilterBar;
+// ✅ NEW COMPONENT: FilterBar.jsx

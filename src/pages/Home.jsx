@@ -96,3 +96,4 @@ function Home() {
 }
 
 export default Home;
+// ✅ NEW PAGE: Home.jsx

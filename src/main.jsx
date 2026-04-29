@@ -12,3 +12,5 @@ ReactDOM.createRoot(document.getElementById("root")).render(
     </FavouritesProvider>
   </ThemeProvider>
 );
+
+// ✅ NEW FILE: main.jsx

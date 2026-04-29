@@ -39,3 +39,4 @@ function CountryCard({ country }) {
 }
 
 export default CountryCard;
+// ✅ NEW COMPONENT: CountryCard.jsx

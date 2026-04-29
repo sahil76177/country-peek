@@ -40,4 +40,4 @@ export function FavouritesProvider({ children }) {
 // Hook
 export function useFavourites() {
   return useContext(FavouritesContext);
-}
+}// ✅ NEW CONTEXT: FavouritesContext.jsx

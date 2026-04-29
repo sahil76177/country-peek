@@ -24,3 +24,4 @@ function Favourites() {
 }
 
 export default Favourites;
+// ✅ NEW PAGE: Favourites.jsx
