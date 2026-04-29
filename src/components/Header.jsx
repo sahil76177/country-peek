@@ -1,18 +1,19 @@
-import { Link } from "react-router-dom";
-import "../styles/App.css";
+import { useTheme } from "../context/ThemeContext";
 
 function Header() {
-return(
-<header className="header">
-<Link to="/" className="header _brand">
-CountryPeek
-</Link>
+  const { theme, toggleTheme } = useTheme();
 
-<nav className="header nav">
-<Link to="/">Home</Link>
-<Link to="/favourites">Favourites</Link>
-</nav>
-</header>
-);
+  return (
+    <header className="header">
+      <h1>CountryPeek</h1>
+
+      <div className="header__nav">
+        <button className="theme-toggle" onClick={toggleTheme}>
+          {theme === "light" ? "Dark Mode" : "Light Mode"}
+        </button>
+      </div>
+    </header>
+  );
 }
+
 export default Header;
